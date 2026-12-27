@@ -8,7 +8,6 @@
 
 - 🌐 サイト / 站点：https://aoi-kuro.loc.cc/
 - 📝 note（AIチーム運用の実録 / AI 团队运营实录）：https://note.com/ai_shitsuji_lab
-- ▶️ YouTube：https://www.youtube.com/@mattyanntoshio
 - 🛒 BOOTH（学習セット・テンプレート / 学习套装与模板）：https://aoi-kuro.booth.pm/
 
 ## このリポジトリについて / 关于这个仓库
